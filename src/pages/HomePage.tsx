@@ -4,7 +4,7 @@ import Header from '../components/Header';
 import BankCard from '../components/BankCard';
 import HeroIllustration from '../components/HeroIllustration';
 
-type Page = 'home' | 'credits' | 'services';
+type Page = 'home' | 'credits';
 
 interface HomePageProps {
   onNavigate: (page: Page) => void;
@@ -143,10 +143,10 @@ const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             </WelcomeText>
             <BankCard />
             <ActionButtons>
-              <ActionBtn onClick={() => onNavigate('credits')}>
+              <ActionBtn $variant="outline">
                 История
               </ActionBtn>
-              <ActionBtn $variant="outline" onClick={() => onNavigate('services')}>
+              <ActionBtn $variant="outline">
                 Поддержка
               </ActionBtn>
             </ActionButtons>
@@ -157,7 +157,7 @@ const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
         <QuickStats>
           <StatCard>
             <StatLabel>Кредитный лимит</StatLabel>
-            <StatValue $color="#2563eb">₽500 000</StatValue>
+            <StatValue $color="#2563eb">₽3 000 000</StatValue>
             <StatMeta>Доступно для оформления</StatMeta>
           </StatCard>
           <StatCard>

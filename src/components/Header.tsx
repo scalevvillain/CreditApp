@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 
-type Page = 'home' | 'credits' | 'services';
+type Page = 'home' | 'credits';
 
 interface HeaderProps {
   activePage: Page;
@@ -138,7 +138,7 @@ const Header: React.FC<HeaderProps> = ({ activePage, onNavigate }) => {
               <circle cx="12" cy="7" r="4"/>
             </svg>
           </Avatar>
-          Имя Фамилия
+          Андрей Никитченко
         </UserInfo>
         <RightInfo>
           <PhoneBlock>
@@ -165,13 +165,12 @@ const Header: React.FC<HeaderProps> = ({ activePage, onNavigate }) => {
           <NavLink $active={activePage === 'credits'} onClick={() => onNavigate('credits')}>
             Кредиты
           </NavLink>
-          <NavLink $active={activePage === 'services'} onClick={() => onNavigate('services')}>
-            Сервисы
-          </NavLink>
         </NavLinks>
-        <CreditBtn onClick={() => onNavigate('credits')}>
-          Оформить кредит
-        </CreditBtn>
+        {activePage !== 'credits' && (
+          <CreditBtn onClick={() => onNavigate('credits')}>
+            Оформить кредит
+          </CreditBtn>
+        )}
       </NavBar>
     </HeaderWrapper>
   );

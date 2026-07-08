@@ -134,7 +134,7 @@ const BankCard: React.FC = () => {
       <CardTop>
         <div>
           <BalanceLabel>Баланс</BalanceLabel>
-          <BalanceAmount>₽5 750,20</BalanceAmount>
+          <BalanceAmount>₽115 750,20</BalanceAmount>
         </div>
         <MastercardIcon>
           <CircleLeft />
